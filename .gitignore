@@ -1,0 +1,8 @@
+venv/
+.venv/
+archive/
+prepared_emotions/
+__pycache__/
+*.pyc
+.DS_Store
+.env
